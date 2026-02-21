@@ -1,3 +1,9 @@
+# Security
+.env
+.secrets/
+*.key
+*.pem
+
 # vagrant files
 .vagrant
 Vagrantfile
